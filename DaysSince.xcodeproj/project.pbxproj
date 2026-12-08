@@ -1,0 +1,471 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D5A7C0DE0000000000000014 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000001 /* Event.swift */; };
+		D5A7C0DE0000000000000015 /* EventStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000002 /* EventStore.swift */; };
+		D5A7C0DE0000000000000016 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000003 /* Theme.swift */; };
+		D5A7C0DE0000000000000017 /* DaysSinceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000004 /* DaysSinceApp.swift */; };
+		D5A7C0DE0000000000000018 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000005 /* AppModel.swift */; };
+		D5A7C0DE0000000000000019 /* EventListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000006 /* EventListView.swift */; };
+		D5A7C0DE000000000000001A /* EventDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000007 /* EventDetailView.swift */; };
+		D5A7C0DE000000000000001B /* EventEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000008 /* EventEditorView.swift */; };
+		D5A7C0DE000000000000001C /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000001 /* Event.swift */; };
+		D5A7C0DE000000000000001D /* EventStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000002 /* EventStore.swift */; };
+		D5A7C0DE000000000000001E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000003 /* Theme.swift */; };
+		D5A7C0DE000000000000001F /* DaysSinceWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE000000000000000C /* DaysSinceWidgetBundle.swift */; };
+		D5A7C0DE0000000000000020 /* SelectEventIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE000000000000000D /* SelectEventIntent.swift */; };
+		D5A7C0DE0000000000000021 /* SingleEventWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE000000000000000E /* SingleEventWidget.swift */; };
+		D5A7C0DE0000000000000022 /* EventListWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE000000000000000F /* EventListWidget.swift */; };
+		D5A7C0DE0000000000000023 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000009 /* Assets.xcassets */; };
+		D5A7C0DE0000000000000024 /* DaysSinceWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D5A7C0DE0000000000000013 /* DaysSinceWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D5A7C0DE0000000000000034 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D5A7C0DE000000000000002A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D5A7C0DE000000000000002C;
+			remoteInfo = DaysSinceWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D5A7C0DE0000000000000030 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D5A7C0DE0000000000000024 /* DaysSinceWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D5A7C0DE0000000000000001 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000002 /* EventStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStore.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000003 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000004 /* DaysSinceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaysSinceApp.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000005 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000006 /* EventListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventListView.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000007 /* EventDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailView.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000008 /* EventEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventEditorView.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D5A7C0DE000000000000000A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D5A7C0DE000000000000000B /* DaysSince.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DaysSince.entitlements; sourceTree = "<group>"; };
+		D5A7C0DE000000000000000C /* DaysSinceWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaysSinceWidgetBundle.swift; sourceTree = "<group>"; };
+		D5A7C0DE000000000000000D /* SelectEventIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectEventIntent.swift; sourceTree = "<group>"; };
+		D5A7C0DE000000000000000E /* SingleEventWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleEventWidget.swift; sourceTree = "<group>"; };
+		D5A7C0DE000000000000000F /* EventListWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventListWidget.swift; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000011 /* DaysSinceWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DaysSinceWidget.entitlements; sourceTree = "<group>"; };
+		D5A7C0DE0000000000000012 /* DaysSince.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DaysSince.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D5A7C0DE0000000000000013 /* DaysSinceWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DaysSinceWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D5A7C0DE000000000000002E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5A7C0DE0000000000000032 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D5A7C0DE0000000000000025 = {
+			isa = PBXGroup;
+			children = (
+				D5A7C0DE0000000000000026 /* Shared */,
+				D5A7C0DE0000000000000027 /* DaysSince */,
+				D5A7C0DE0000000000000028 /* DaysSinceWidget */,
+				D5A7C0DE0000000000000029 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D5A7C0DE0000000000000026 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				D5A7C0DE0000000000000001 /* Event.swift */,
+				D5A7C0DE0000000000000002 /* EventStore.swift */,
+				D5A7C0DE0000000000000003 /* Theme.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D5A7C0DE0000000000000027 /* DaysSince */ = {
+			isa = PBXGroup;
+			children = (
+				D5A7C0DE0000000000000004 /* DaysSinceApp.swift */,
+				D5A7C0DE0000000000000005 /* AppModel.swift */,
+				D5A7C0DE0000000000000006 /* EventListView.swift */,
+				D5A7C0DE0000000000000007 /* EventDetailView.swift */,
+				D5A7C0DE0000000000000008 /* EventEditorView.swift */,
+				D5A7C0DE0000000000000009 /* Assets.xcassets */,
+				D5A7C0DE000000000000000A /* Info.plist */,
+				D5A7C0DE000000000000000B /* DaysSince.entitlements */,
+			);
+			path = DaysSince;
+			sourceTree = "<group>";
+		};
+		D5A7C0DE0000000000000028 /* DaysSinceWidget */ = {
+			isa = PBXGroup;
+			children = (
+				D5A7C0DE000000000000000C /* DaysSinceWidgetBundle.swift */,
+				D5A7C0DE000000000000000D /* SelectEventIntent.swift */,
+				D5A7C0DE000000000000000E /* SingleEventWidget.swift */,
+				D5A7C0DE000000000000000F /* EventListWidget.swift */,
+				D5A7C0DE0000000000000010 /* Info.plist */,
+				D5A7C0DE0000000000000011 /* DaysSinceWidget.entitlements */,
+			);
+			path = DaysSinceWidget;
+			sourceTree = "<group>";
+		};
+		D5A7C0DE0000000000000029 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D5A7C0DE0000000000000012 /* DaysSince.app */,
+				D5A7C0DE0000000000000013 /* DaysSinceWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D5A7C0DE000000000000002B /* DaysSince */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5A7C0DE0000000000000037 /* Build configuration list for PBXNativeTarget "DaysSince" */;
+			buildPhases = (
+				D5A7C0DE000000000000002D /* Sources */,
+				D5A7C0DE000000000000002E /* Frameworks */,
+				D5A7C0DE000000000000002F /* Resources */,
+				D5A7C0DE0000000000000030 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D5A7C0DE0000000000000035 /* PBXTargetDependency */,
+			);
+			name = DaysSince;
+			productName = DaysSince;
+			productReference = D5A7C0DE0000000000000012 /* DaysSince.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D5A7C0DE000000000000002C /* DaysSinceWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5A7C0DE0000000000000038 /* Build configuration list for PBXNativeTarget "DaysSinceWidgetExtension" */;
+			buildPhases = (
+				D5A7C0DE0000000000000031 /* Sources */,
+				D5A7C0DE0000000000000032 /* Frameworks */,
+				D5A7C0DE0000000000000033 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DaysSinceWidgetExtension;
+			productName = DaysSinceWidgetExtension;
+			productReference = D5A7C0DE0000000000000013 /* DaysSinceWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D5A7C0DE000000000000002A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D5A7C0DE000000000000002B = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					D5A7C0DE000000000000002C = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = D5A7C0DE0000000000000036 /* Build configuration list for PBXProject "DaysSince" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D5A7C0DE0000000000000025;
+			productRefGroup = D5A7C0DE0000000000000029 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D5A7C0DE000000000000002B /* DaysSince */,
+				D5A7C0DE000000000000002C /* DaysSinceWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D5A7C0DE000000000000002F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5A7C0DE0000000000000023 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5A7C0DE0000000000000033 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D5A7C0DE000000000000002D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5A7C0DE0000000000000014 /* Event.swift in Sources */,
+				D5A7C0DE0000000000000015 /* EventStore.swift in Sources */,
+				D5A7C0DE0000000000000016 /* Theme.swift in Sources */,
+				D5A7C0DE0000000000000017 /* DaysSinceApp.swift in Sources */,
+				D5A7C0DE0000000000000018 /* AppModel.swift in Sources */,
+				D5A7C0DE0000000000000019 /* EventListView.swift in Sources */,
+				D5A7C0DE000000000000001A /* EventDetailView.swift in Sources */,
+				D5A7C0DE000000000000001B /* EventEditorView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5A7C0DE0000000000000031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5A7C0DE000000000000001C /* Event.swift in Sources */,
+				D5A7C0DE000000000000001D /* EventStore.swift in Sources */,
+				D5A7C0DE000000000000001E /* Theme.swift in Sources */,
+				D5A7C0DE000000000000001F /* DaysSinceWidgetBundle.swift in Sources */,
+				D5A7C0DE0000000000000020 /* SelectEventIntent.swift in Sources */,
+				D5A7C0DE0000000000000021 /* SingleEventWidget.swift in Sources */,
+				D5A7C0DE0000000000000022 /* EventListWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D5A7C0DE0000000000000035 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D5A7C0DE000000000000002C /* DaysSinceWidgetExtension */;
+			targetProxy = D5A7C0DE0000000000000034 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D5A7C0DE0000000000000039 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_GROUP_ID = "group.$(BUNDLE_ID_PREFIX).DaysSince";
+				BUNDLE_ID_PREFIX = com.jackwalsh;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D5A7C0DE000000000000003A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_GROUP_ID = "group.$(BUNDLE_ID_PREFIX).DaysSince";
+				BUNDLE_ID_PREFIX = com.jackwalsh;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D5A7C0DE000000000000003B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DaysSince/DaysSince.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5ED6N637D5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DaysSince/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Days Since";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).DaysSince";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D5A7C0DE000000000000003C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DaysSince/DaysSince.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5ED6N637D5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DaysSince/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Days Since";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).DaysSince";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D5A7C0DE000000000000003D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DaysSinceWidget/DaysSinceWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5ED6N637D5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DaysSinceWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Days Since";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).DaysSince.Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D5A7C0DE000000000000003E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DaysSinceWidget/DaysSinceWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5ED6N637D5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DaysSinceWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Days Since";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).DaysSince.Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D5A7C0DE0000000000000036 /* Build configuration list for PBXProject "DaysSince" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5A7C0DE0000000000000039 /* Debug */,
+				D5A7C0DE000000000000003A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D5A7C0DE0000000000000037 /* Build configuration list for PBXNativeTarget "DaysSince" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5A7C0DE000000000000003B /* Debug */,
+				D5A7C0DE000000000000003C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D5A7C0DE0000000000000038 /* Build configuration list for PBXNativeTarget "DaysSinceWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5A7C0DE000000000000003D /* Debug */,
+				D5A7C0DE000000000000003E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D5A7C0DE000000000000002A /* Project object */;
+}
